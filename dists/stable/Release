@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 13 Dec 2026 17:39:58 +0000
+Description: ollama-desktop (Debian trixie)
+Label: ollama-desktop
+Origin: ollama-desktop
+Suite: stable
+MD5Sum:
+ cca86a2f44f369e4a9b15508375075a0            13954 main/binary-amd64/Packages
+ edceecccc90dfb0708e8410741127892             3537 main/binary-amd64/Packages.gz
+SHA1:
+ 7fe84caf6068ffad149250556135a2a20135f3b8            13954 main/binary-amd64/Packages
+ 87f61b1d283de4f0dfe8e07de2175031b38fd628             3537 main/binary-amd64/Packages.gz
+SHA256:
+ b2b1fe1a47954d32ca7b6a67cfe2cf1d50da143f11885acdf09a1fb029c7f575            13954 main/binary-amd64/Packages
+ 708043fabdd3905f92fa74ab5f12c4c508805360d5571789496eec04f337e319             3537 main/binary-amd64/Packages.gz
+SHA512:
+ f2810c7535f0924aea154705a5fc8bdb85ff85ab083eeb0a5ca26b40fc81848c76c3a1dc73a317acccd15d9c216677c0d60656cc2ca8b7efd57b4b78f66c2cc1            13954 main/binary-amd64/Packages
+ 235bf79a60477ac73cbb075c828277aa1b173636cbff1effb99f64b59834fdbf24fe881adb83b4149fa088b66788a1b7f06e9133f77f2f06867c35fe7fc5d9e6             3537 main/binary-amd64/Packages.gz
