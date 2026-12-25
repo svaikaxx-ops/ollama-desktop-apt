@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 25 Dec 2026 21:26:15 +0000
+Description: ollama-desktop (Debian trixie)
+Label: ollama-desktop
+Origin: ollama-desktop
+Suite: stable
+MD5Sum:
+ c1b6a1aa324254f44ab6682794655a74            14203 main/binary-amd64/Packages
+ b6c4a75e2c3f8670df27f8865418f35f             3550 main/binary-amd64/Packages.gz
+ a65fd7be40667091162cff20f8844b3d             8072 main/binary-arm64/Packages
+ 22fe336405c265ad33277c04f2345a95             1855 main/binary-arm64/Packages.gz
+SHA1:
+ 90867d2e006086fe55505aaca20be5450aeec7c8            14203 main/binary-amd64/Packages
+ f163b77e51d9fae160d793262ca0eec4bddc88f8             3550 main/binary-amd64/Packages.gz
+ f5a87e8526b530b3c883f263f11911226a08c5f4             8072 main/binary-arm64/Packages
+ 49b8010b040179fc330e3b93da5ca7ff386b09f3             1855 main/binary-arm64/Packages.gz
+SHA256:
+ 348c12ad126aad5cca73754857f130437a7e02534d7a0a3e55e3683a3278aa51            14203 main/binary-amd64/Packages
+ a6d9c5e93f3c7ff2617270fb96ce3a6a47282333cebc200abc364b7e4ad63477             3550 main/binary-amd64/Packages.gz
+ 5e291c385e99fc43cc0af4f867fae5d9ca00aea76508306c62178a19ab6e30b7             8072 main/binary-arm64/Packages
+ 0fa8ba0f1435e90d8fffedc96465b78325968be886d484a7f06d1ab3768b3b48             1855 main/binary-arm64/Packages.gz
+SHA512:
+ 5629819e85f4bdff338b3542aa753549668dacf7fb65a513f1099aa931e12d4b459b8d72e5b9c3af900cf16342f97a666bd6c208e386f0a145f61f304dd00ddf            14203 main/binary-amd64/Packages
+ ca0855ff12f7787f21d863f646ebb5dee37b7b23f752ed9d6a3b4a7adff3e1d69aecfa6dd9ded79cbedbe91a1295133fa64724598a048ba8b0bb0656ad69a036             3550 main/binary-amd64/Packages.gz
+ 1632311e7acf8e617873024fd98cb293f39bd2fc507be59bc02c6cd7562f14c199597e6b6a555e2df26e3f7f4c38d643b02e1933c8cfdf837c2a4cf54842e7cd             8072 main/binary-arm64/Packages
+ 2f531fe7f214f35716f8f8e1f655e5294aecb9fa23fc4eaec380997f76d36db47598ed88aaefaeda4d5ac80070cd2b4bb1c8d854774c6346bdcb9bc0f67c5de0             1855 main/binary-arm64/Packages.gz
