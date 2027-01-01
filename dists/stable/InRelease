@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 01 Jan 2027 23:11:57 +0000
+Description: ollama-desktop (Debian trixie)
+Label: ollama-desktop
+Origin: ollama-desktop
+Suite: stable
+MD5Sum:
+ 53959679db7477de2e763897dd4221d8            15277 main/binary-amd64/Packages
+ 35e0bcd5701d315a471c14fa8e62cf7f             3742 main/binary-amd64/Packages.gz
+ 2ca1882eb96a42830c9ae92c83ad0378             8074 main/binary-arm64/Packages
+ b2dce9a923f18cf0f1e2ac0b1ddf6fa2             1873 main/binary-arm64/Packages.gz
+SHA1:
+ be7bc432067d241343c3a1ef120ece1c8573ae6a            15277 main/binary-amd64/Packages
+ c4b9da85490ce512b8db79a3ddeaf0f78fe1eccf             3742 main/binary-amd64/Packages.gz
+ 7975b7f01047bc3de1beb3d3a8cfd90dc04c4260             8074 main/binary-arm64/Packages
+ 7abc6c8f9fdb9a5531e46b507b8153bb08516553             1873 main/binary-arm64/Packages.gz
+SHA256:
+ 5d50f9aa4c2f6141ca52b56237e0127a89ccbc5368d37c350a8bad093833d0d3            15277 main/binary-amd64/Packages
+ a57fefdc5aee6c67b586cb2b36f5b3d0883c18e4ac0e57cde11398a71a80afca             3742 main/binary-amd64/Packages.gz
+ 73eebeb7de59c12b4fe1cf86e8f273d14d582768412c4b3e7e1a065d81fa6489             8074 main/binary-arm64/Packages
+ 360e382d13c10c70d04909e03b11d18ae5c148bac5fbd784b86c1e340c0d031c             1873 main/binary-arm64/Packages.gz
+SHA512:
+ 0392dacd4e319a37cb0f463e586f7a12c2560cc372ef6fdb5251f55c469bf7bb875b7e37c4a904589a4613ecc257bd2c639a860fe0a0a6846fe76034a664b9eb            15277 main/binary-amd64/Packages
+ 4ea9e1ffc2001f2d397be46b753f2cf5af2523abdf9c4c1c575db638bfd857a646b99b705ecbfd60d9ce8bf534d656debf4cc3008f8cf78d2c1cd49551ea4cd9             3742 main/binary-amd64/Packages.gz
+ 34692e8e94fe439fa754f6a0d27ec40574cbd3cbf5987ac434173526616202fd76e75d41d862c33f23dec79b88cfbf69f6c383618a35587607843b181738abea             8074 main/binary-arm64/Packages
+ de581fe1cabe359943261a9257a5c02ec234a35e1b071b818e204d4b1dc770d5fccc7aa723356c4e1c669d7bafb458fd5f44d4793e8d7b2d21878976dacd1c45             1873 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQb/TPytTWy7BFcwPYUVYSGCWwBjwUCazgyvQAKCRAUVYSGCWwB
+j42lAP9N8wABxYR6y0IVCUfhOTOtwBs2NTeG1iQg3vMMcRwA2gD+MNXis+RTKQW5
+h35T+YgU4g1dwvnZsFbE5eQty1CMxQk=
+=GIGC
+-----END PGP SIGNATURE-----

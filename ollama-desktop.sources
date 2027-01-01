@@ -1,0 +1,7 @@
+# ollama-desktop apt saugykla (#89) — įdėjo paketas ollama-desktop.
+# Atnaujinimai: sudo apt update && sudo apt upgrade
+Types: deb
+URIs: https://svaikaxx-ops.github.io/ollama-desktop-apt
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/ollama-desktop-archive-keyring.gpg

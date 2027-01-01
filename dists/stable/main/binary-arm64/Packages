@@ -1,0 +1,110 @@
+Package: ollama-desktop
+Architecture: arm64
+Version: 1.1.33-1
+Priority: optional
+Section: x11
+Maintainer: svaikaxx-ops <svaikaxx-ops@users.noreply.github.com>
+Installed-Size: 97151
+Depends: bubblewrap, dbus-user-session, fontconfig, fonts-dejavu-core, git, libc6 (>= 2.39), libegl1, libpam-modules-bin, libxkbcommon-x11-0, mpv, openssh-client, pipewire-bin, pipewire-pulse, wireplumber, xinit, xserver-xorg-core, xserver-xorg-input-libinput, yt-dlp
+Recommends: xdg-desktop-portal, xdg-utils, ffmpeg, cava, tesseract-ocr, tesseract-ocr-lit, pulseaudio-utils, udisks2, eject, bluez, openvpn, cups-client, polkitd, pkexec, fonts-jetbrains-mono, fonts-noto-color-emoji, mat2, testdisk, extundelete, gocryptfs, sshfs, rclone, jmtpfs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, lsd, bat, fd-find, git-delta, fzf, zoxide, starship, geoip-bin, geoip-database, xserver-xephyr, systemd-timesyncd | time-daemon
+Suggests: network-manager
+Breaks: ollama-desktop-webview
+Replaces: ollama-desktop-webview
+Filename: pool/main/o/ollama-desktop/ollama-desktop_1.1.33-1_arm64.deb
+Size: 24855164
+MD5sum: ea2d22a5811e82b37e7fa8b3cb754d35
+SHA1: 9fd2c2db6eaed6696c78992bce96171d852d6d85
+SHA256: e6fe8b455dac7b4d8b49dea5eb419003d6c218b9f98393de2f5026cb66202a40
+SHA512: 9037166fc31985b37535ce38d36ef7d5f74cd11138318638ad933180c1f6b18706fac201489c7f67e4220cd61c1c79e6a98086cf4d465306cc975dddb48713bb
+Description: AI darbalaukis Linux'ui — langų tvarkyklė su vietiniu Ollama modeliu
+ AI darbalaukis Linux'ui: pati langų tvarkyklė (X11), kurioje vietinis Ollama
+ modelis mato ir valdo kodą, terminalą, failus, naršyklę ir sistemą.
+
+Package: ollama-desktop
+Architecture: arm64
+Version: 1.1.39-1
+Priority: optional
+Section: x11
+Maintainer: svaikaxx-ops <svaikaxx-ops@users.noreply.github.com>
+Installed-Size: 97494
+Depends: bubblewrap, dbus-user-session, fontconfig, fonts-dejavu-core, git, libc6 (>= 2.39), libegl1, libpam-modules-bin, libxkbcommon-x11-0, mpv, openssh-client, pipewire-bin, pipewire-pulse, wireplumber, xinit, xserver-xorg-core, xserver-xorg-input-libinput, yt-dlp
+Recommends: xdg-desktop-portal, xdg-utils, ffmpeg, cava, tesseract-ocr, tesseract-ocr-lit, pulseaudio-utils, udisks2, eject, bluez, openvpn, cups-client, polkitd, pkexec, fonts-jetbrains-mono, fonts-noto-color-emoji, mat2, testdisk, extundelete, gocryptfs, sshfs, rclone, jmtpfs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, lsd, bat, fd-find, git-delta, fzf, zoxide, starship, geoip-bin, geoip-database, xserver-xephyr, systemd-timesyncd | time-daemon
+Suggests: network-manager
+Breaks: ollama-desktop-webview
+Replaces: ollama-desktop-webview
+Filename: pool/main/o/ollama-desktop/ollama-desktop_1.1.39-1_arm64.deb
+Size: 24947308
+MD5sum: aeb52dd8d09ed9440bd6a437cb548db0
+SHA1: 55981eac0e68c456bacba19d76ad2fe89cb13a02
+SHA256: 06e5acf611348c8b17b356046c1766270f548bd621f157bb3a7ebf339de308ee
+SHA512: f6b233d45236cf21dec3a6b5064d13f2a0c04702a42c5f20b5f1e1c01fa16ca52cc05be2609fa5a38e90a5c6158e6610662bb91bf4b0439ee830f71705cbead5
+Description: AI darbalaukis Linux'ui — langų tvarkyklė su vietiniu Ollama modeliu
+ AI darbalaukis Linux'ui: pati langų tvarkyklė (X11), kurioje vietinis Ollama
+ modelis mato ir valdo kodą, terminalą, failus, naršyklę ir sistemą.
+
+Package: ollama-desktop
+Architecture: arm64
+Version: 1.1.91-1
+Priority: optional
+Section: x11
+Maintainer: svaikaxx-ops <svaikaxx-ops@users.noreply.github.com>
+Installed-Size: 94956
+Depends: bubblewrap, dbus-user-session, fontconfig, fonts-dejavu-core, git, libc6 (>= 2.39), libegl1, libpam-modules-bin, libxkbcommon-x11-0, mpv, openssh-client, pipewire-bin, pipewire-pulse, wireplumber, xinit, xserver-xorg-core, xserver-xorg-input-libinput, yt-dlp
+Recommends: xdg-desktop-portal, xdg-utils, ffmpeg, cava, tesseract-ocr, tesseract-ocr-lit, pulseaudio-utils, udisks2, eject, bluez, openvpn, polkitd, pkexec, fonts-jetbrains-mono, fonts-noto-color-emoji, mat2, testdisk, extundelete, gocryptfs, sshfs, rclone, jmtpfs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, lsd, bat, fd-find, git-delta, fzf, zoxide, starship, geoip-bin, geoip-database, xserver-xephyr, systemd-timesyncd | time-daemon
+Suggests: network-manager
+Breaks: ollama-desktop-webview
+Replaces: ollama-desktop-webview
+Filename: pool/main/o/ollama-desktop/ollama-desktop_1.1.91-1_arm64.deb
+Size: 24460668
+MD5sum: 58c54869ad469b38cadabe52cf44892d
+SHA1: 4281e9e65886e499a4feeebc9933be67451c8959
+SHA256: 060aaeb684e5049a2ec4657db8d8493deab4a1a0088a8e6a7f5084e2cdc1933c
+SHA512: c34b7a327a6152c5210af717116c96677c50d3a64256afc6ae022e897edc8b06a0e57e96f0aa3d786693b88b19ab1ff8b4a68c9540cc273288fe16c31f1ec4dc
+Description: AI darbalaukis Linux'ui — langų tvarkyklė su vietiniu Ollama modeliu
+ AI darbalaukis Linux'ui: pati langų tvarkyklė (X11), kurioje vietinis Ollama
+ modelis mato ir valdo kodą, terminalą, failus, naršyklę ir sistemą.
+
+Package: ollama-desktop
+Architecture: arm64
+Version: 1.1.99-1
+Priority: optional
+Section: x11
+Maintainer: svaikaxx-ops <svaikaxx-ops@users.noreply.github.com>
+Installed-Size: 94968
+Depends: bubblewrap, dbus-user-session, fontconfig, fonts-dejavu-core, git, libc6 (>= 2.39), libegl1, libpam-modules-bin, libxkbcommon-x11-0, mpv, openssh-client, pipewire-bin, pipewire-pulse, wireplumber, xinit, xserver-xorg-core, xserver-xorg-input-libinput, yt-dlp
+Recommends: xdg-desktop-portal, xdg-utils, ffmpeg, cava, tesseract-ocr, tesseract-ocr-lit, pulseaudio-utils, udisks2, eject, bluez, openvpn, polkitd, pkexec, fonts-jetbrains-mono, fonts-noto-color-emoji, mat2, testdisk, extundelete, gocryptfs, sshfs, rclone, jmtpfs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, lsd, bat, fd-find, git-delta, fzf, zoxide, starship, geoip-bin, geoip-database, xserver-xephyr, systemd-timesyncd | time-daemon
+Suggests: network-manager
+Breaks: ollama-desktop-webview
+Replaces: ollama-desktop-webview
+Filename: pool/main/o/ollama-desktop/ollama-desktop_1.1.99-1_arm64.deb
+Size: 24418656
+MD5sum: e4c6032e4eb6b21a75434e52602442f3
+SHA1: 3d430836960a890ba3a72ea12cb7532355d905a4
+SHA256: 559b57739d8f2cbf6a36543edc1d4402e724596c19948436c222b0898651aa5b
+SHA512: 62576badc47482beeafbb1aa6eef1a9fb04f583a3a6370012b5da9875d198753895fa8303d4afdb50d2560e7c631f2a765803ab339a3c621f5c18a9b83f729ce
+Description: AI darbalaukis Linux'ui — langų tvarkyklė su vietiniu Ollama modeliu
+ AI darbalaukis Linux'ui: pati langų tvarkyklė (X11), kurioje vietinis Ollama
+ modelis mato ir valdo kodą, terminalą, failus, naršyklę ir sistemą.
+
+Package: ollama-desktop
+Architecture: arm64
+Version: 1.2.0-1
+Priority: optional
+Section: x11
+Maintainer: svaikaxx-ops <svaikaxx-ops@users.noreply.github.com>
+Installed-Size: 94132
+Depends: bubblewrap, dbus-user-session, fontconfig, fonts-dejavu-core, git, libc6 (>= 2.39), libegl1, libpam-modules-bin, libxkbcommon-x11-0, mpv, openssh-client, pipewire-bin, pipewire-pulse, wireplumber, xinit, xserver-xorg-core, xserver-xorg-input-libinput, yt-dlp
+Recommends: xdg-desktop-portal, xdg-utils, ffmpeg, cava, tesseract-ocr, tesseract-ocr-lit, pulseaudio-utils, udisks2, eject, bluez, openvpn, polkitd, pkexec, fonts-jetbrains-mono, fonts-noto-color-emoji, mat2, testdisk, extundelete, gocryptfs, sshfs, rclone, jmtpfs, zsh, zsh-autosuggestions, zsh-syntax-highlighting, lsd, bat, fd-find, git-delta, fzf, zoxide, starship, geoip-bin, geoip-database, xserver-xephyr, systemd-timesyncd | time-daemon
+Suggests: network-manager
+Breaks: ollama-desktop-webview
+Replaces: ollama-desktop-webview
+Filename: pool/main/o/ollama-desktop/ollama-desktop_1.2.0-1_arm64.deb
+Size: 24222436
+MD5sum: a558980e5265dae71d3a94decfa6fb6d
+SHA1: 06e55b86f15a2901e65dcb4c128b52dbf7caef6c
+SHA256: becc32822268342ec79dbf54e579818dee8989d1eee760568a60eccc9b1085ff
+SHA512: d2a5902dcbe882cf6b3f88eba2cc077b922f070e9f0275b2f39b7038a38f4b0319bef4520dda79bd97f59d87e2f1056fe9e1b181a190c7046fba13daa877d620
+Description: AI darbalaukis Linux'ui — langų tvarkyklė su vietiniu Ollama modeliu
+ AI darbalaukis Linux'ui: pati langų tvarkyklė (X11), kurioje vietinis Ollama
+ modelis mato ir valdo kodą, terminalą, failus, naršyklę ir sistemą.
+
